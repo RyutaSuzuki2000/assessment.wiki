@@ -4,5 +4,10 @@
 
 あなたの名前を入力して診断するボタンを押してください。
 
-### これは h3 タグです。
+### 診断結果の詳細
+
+[診断結果の詳細はこちら](Results)
+
+### ゲームへのリング
+
 [こちらのリンク](https://ryutasuzuki2000.github.io/assessment/assessment.html)から遊べます。
